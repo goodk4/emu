@@ -44,12 +44,13 @@
    "size": 36280670
   },
   "gba.apk": {
-   "name": "mGBA",
-   "pkg": "com.mgba.romsemulators",
-   "code": 105,
-   "ver": "mGBA",
-   "sha256": "d4e5865dd78084239aa5d63d8ed640fa423abc0fdc850e61f44345205ab8f03e",
-   "size": 5592510
+   "name": "SkyEmu",
+   "pkg": "com.sky.SkyEmu",
+   "code": 32,
+   "ver": "v3.2",
+   "sha256": "7cbfaf3e3e22d3c6e0b866c31248415c400533112b4ccacb3204f9be646981f4",
+   "size": 105716083,
+   "parts": 6
   },
   "ds.apk": {
    "name": "melonDS",
@@ -60,12 +61,12 @@
    "size": 21061910
   },
   "n64.apk": {
-   "name": "M64Plus FZ",
-   "pkg": "org.mupen64plusae.v3.fzurita",
-   "code": 335,
-   "ver": "3.0.335 (beta)-free",
-   "sha256": "896a2b1a07b949991f0bc86bcbd090b35cc0f83306c04ef7a0417e35e3a35623",
-   "size": 47116138,
+   "name": "Gopher64",
+   "pkg": "io.github.gopher64.gopher64",
+   "code": 1002004,
+   "ver": "1.2.4",
+   "sha256": "e8757ba52b3435e267eeaaeee52ef566bf17f84694ec55f74ed24686c49be237",
+   "size": 55654312,
    "parts": 3
   },
   "wii.apk": {
