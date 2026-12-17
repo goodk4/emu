@@ -45,11 +45,11 @@
   },
   "gba.apk": {
    "name": "mGBA",
-   "pkg": "com.fastemulator.gba",
-   "code": 90062,
-   "ver": "2.1.1",
-   "sha256": "56f4c8862f4f81a0f412133c1f12b8f2f7cc1d484da3fb6d3a77a8ba90c473c1",
-   "size": 6425312
+   "pkg": "com.mgba.romsemulators",
+   "code": 105,
+   "ver": "mGBA",
+   "sha256": "d4e5865dd78084239aa5d63d8ed640fa423abc0fdc850e61f44345205ab8f03e",
+   "size": 5592510
   },
   "ds.apk": {
    "name": "melonDS",
