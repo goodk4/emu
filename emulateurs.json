@@ -1,0 +1,85 @@
+{
+ "v": 1,
+ "emus": {
+  "ps2.apk": {
+   "name": "ARMSX2",
+   "pkg": "com.armsx2",
+   "code": 1891,
+   "ver": "3.0.3",
+   "sha256": "056d84f7baebfa8e24f2683550ce7a7800fc6798384e836d5a69e37105cfd3d6",
+   "size": 68237884
+  },
+  "psp.apk": {
+   "name": "PPSSPP",
+   "pkg": "org.ppsspp.ppsspp",
+   "code": 200010000,
+   "ver": "v2.0.1",
+   "sha256": "0e17e29946032b5efeb4e7984b84380f192a8a549100add2a7daf902065d581b",
+   "size": 47276104
+  },
+  "vita.apk": {
+   "name": "Vita3K",
+   "pkg": "org.vita3k.emulator",
+   "code": 21,
+   "ver": "0.2.1",
+   "sha256": "0df658492eccbf45068b0d4fd3c99f0c631a62723b4b0217c123d01d95ac32d7",
+   "size": 30190631
+  },
+  "xbox.apk": {
+   "name": "hakuX",
+   "pkg": "com.rfandango.haku_x",
+   "code": 9,
+   "ver": "1.3.0",
+   "sha256": "143f9e602ab20a7143f357d3a5fa8eba145bdd6cde90d80cbcfadfd7919e9176",
+   "size": 7146114
+  },
+  "dc.apk": {
+   "name": "Flycast",
+   "pkg": "com.flycast.emulator",
+   "code": 3302,
+   "ver": "v2.7-1-g44e4c7b50",
+   "sha256": "1ac54d77b8283f6d58d077396d0916ec12c15b7e4ada9d957836a64590756c00",
+   "size": 36280670
+  },
+  "gba.apk": {
+   "name": "mGBA",
+   "pkg": "com.fastemulator.gba",
+   "code": 90062,
+   "ver": "2.1.1",
+   "sha256": "56f4c8862f4f81a0f412133c1f12b8f2f7cc1d484da3fb6d3a77a8ba90c473c1",
+   "size": 6425312
+  },
+  "ds.apk": {
+   "name": "melonDS",
+   "pkg": "me.magnum.melonds",
+   "code": 40,
+   "ver": "2.0.1 GH",
+   "sha256": "646eb4564c71b0817ace6474e92c169da16630d58826c43e0fe648896311ec94",
+   "size": 21061910
+  },
+  "n64.apk": {
+   "name": "M64Plus FZ",
+   "pkg": "org.mupen64plusae.v3.fzurita",
+   "code": 335,
+   "ver": "3.0.335 (beta)-free",
+   "sha256": "896a2b1a07b949991f0bc86bcbd090b35cc0f83306c04ef7a0417e35e3a35623",
+   "size": 47116138
+  },
+  "wii.apk": {
+   "name": "Dolphin",
+   "pkg": "org.dolphinemu.dolphinemu",
+   "code": 43134,
+   "ver": "2609b",
+   "sha256": "9171e6d39a8d691e5a1fe1e518c56f909768fa837ee21437a06241f87f4b5130",
+   "size": 21998829
+  },
+  "switch.apk": {
+   "name": "Eden",
+   "pkg": "dev.eden.eden_emulator",
+   "code": 32873047,
+   "ver": "1f6734c",
+   "sha256": "befbf70b1a05715811fe092ef9cf71e6f1c1672008a6c5caa31d633e99615668",
+   "size": 24970363
+  }
+ }
+}
